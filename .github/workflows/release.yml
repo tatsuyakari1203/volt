@@ -79,7 +79,7 @@ jobs:
           "$hash *$($setup.Name)" | Set-Content "$($setup.FullName).sha256" -Encoding ascii
           Get-Content "$($setup.FullName).sha256"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: volt-windows-installer
           path: |
